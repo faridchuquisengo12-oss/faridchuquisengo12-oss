@@ -110,36 +110,10 @@ Proyecto académico desarrollado en el curso de Arquitectura Web de la UPC.
 - Desarrollo de funcionalidades de registro, consulta y reportes.
 - Implementación e integración de APIs REST.
 - Integración de autenticación mediante JWT y Spring Security.
-- Gestión de datos mediante MySQL.
+- Gestión de bases de datos mediante MySQL.
 - Contenerización del backend con Docker.
-- Despliegue del frontend, backend y base de datos en la nube.
+- Despliegue del frontend en Vercel, backend en Render y base de datos en Railway.
 - Control de versiones mediante Git y GitHub.
-
-### Arquitectura de despliegue
-
-```mermaid
-flowchart TD
-    U["Usuario / Navegador"]
-    F["Frontend - Angular / TypeScript"]
-    B["Backend - Java / Spring Boot"]
-    D[("Base de datos - MySQL")]
-
-    U -->|HTTPS| F
-    F -->|REST API / JWT| B
-    B -->|JDBC / JPA| D
-
-    subgraph Vercel
-        F
-    end
-
-    subgraph Render
-        B
-    end
-
-    subgraph Railway
-        D
-    end
-```
 
 ### 🔗 Enlaces del proyecto
 
